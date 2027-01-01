@@ -4,6 +4,7 @@
     "notice": "该网页由Lucas制作，谁盗用谁是小呆逼",
     "algorithm": "Ed25519",
     "files": {
+      "art-0676f8359802.bin": "0676f83598025102a1fb1ddd78dce8ebe0c8d77cee366501af60af789bab3c5b",
       "art-06eda3cf9283.bin": "06eda3cf9283f77b1b367d24ca257927a9dc83062f19ca7c703a6184403375bf",
       "art-2f072043b1d3.bin": "2f072043b1d3f4357c8512af81595170191a45cb25945e46a01f6c9232280768",
       "art-689d832c7b8c.bin": "689d832c7b8c48c0a2e53bce8c7d77f73a27a876dcb9c1bff4e0b94821a065bc",
@@ -12,12 +13,13 @@
       "art-b2c7d809199c.bin": "b2c7d809199c01b88913f25edb3adc971cf2b438df40e3698902a94565858b4e",
       "art-bb8e6a528882.bin": "bb8e6a52888268b5a993403fc3026aac6ecfeb539fd2443b6c475c6b97399444",
       "art-c41e3421b293.bin": "c41e3421b29366334059a2f6d25b54ff4dcc4586a3862c2fa7316443b26ae2c9",
-      "art-c505bac71db4.bin": "c505bac71db4fd56c24408938d3d3fda6155696c949780423e0ae8a0b5bf3f80",
       "art-e47b0e42d162.bin": "e47b0e42d1625cb95a4636700af47be95447fc95bf8f091ac3133c107af5296c",
       "art-edb715ff2918.bin": "edb715ff291879a0d8b3472cf0308ca03f1d974c00f8ef5e5dbcaa953a924169",
-      "index.html": "52c64860cd6333a98fa821bfc97852d0a52ea1febdd4cf29fe3d619ccce32410"
+      "guide-steps.webp": "bd408bbeb2781210c3e7df443136014104962e7f133114a1eb6cdebfd47e85e3",
+      "index.html": "5587d48fa36782a08026343476c35f2464a532b83f761063e997b110b9857cf8",
+      "miyoushe-guide.mp4": "3928ea50f49183aa3472c0cdae40661f653de45550a8242013f51972349b6899"
     }
   },
   "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAujfw1LvJn2NDynPHQcZ8XSiwfeslQrvFrQyvQeOk1e8=\n-----END PUBLIC KEY-----\n",
-  "signature": "AmApwo2NqYDfWICAVwwgjxq16gsI4Utng3j94RB22HE/jNYc0QRLaRXkqSC+KhyJo27mFCPlSSoMT7A7eo49Bg=="
+  "signature": "rVu2G18qJtfQaNdAV6kfgQvOokvo2Ay1jzDRiuZCNIQ8Pb/gxfYDx/88gIb2ZOybbvjzXky4BZuZSCSNmjgJBw=="
 }
